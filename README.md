@@ -1,0 +1,1 @@
+v13.3: Progress ring restored, summary table + Export/Email/Print/Finish, explicit redirect, optional auto-redirect toggle.
